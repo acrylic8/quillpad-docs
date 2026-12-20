@@ -7,6 +7,7 @@ To create a note:
 1. Open Quillpad.
 2. Select **New note**.
 3. Type a title and a few words.
-4. Select **Save**.
+4. Click **Save**.
 
 Your note appears at the top of your note list.
+
