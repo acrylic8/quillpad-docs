@@ -1,0 +1,8 @@
+extends: existence
+message: "Remove the filler word '%s'."
+level: warning
+ignorecase: true
+tokens:
+  - simply
+  - just
+  - easily
