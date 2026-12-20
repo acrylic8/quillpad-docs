@@ -1,0 +1,7 @@
+Quillpad features (invented for practice)
+
+- New note: create a note with a title and a body.
+- Pin: keep up to five notes at the top of the list.
+- Tags: add one or more tags to a note, and filter the list by tag.
+- Search: find a note by any word in its title or body.
+- Version note: this list describes Quillpad 1.0.
